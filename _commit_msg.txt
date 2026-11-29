@@ -1,0 +1,1 @@
+Expand SME ops platform: leads, estimates, work orders, vendors, POs, expenses, employees, contracts, assets, time entries.
